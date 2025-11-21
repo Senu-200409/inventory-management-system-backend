@@ -1,0 +1,259 @@
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ The INSERT statement conflicted with the CHECK constraint "CK__StockTran__Trans__69FBBC1F". The conflict occurred in database "inventory_db", table "dbo.StockTransactions", column 'TransactionType'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCustomersDetails ~ Invalid object name 'customer'.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Invalid object name 'product'.;
+01/01/0001 00:00:00 ~ AddPurchaseOrdersDetails ~ The INSERT statement conflicted with the FOREIGN KEY constraint "FK__PurchaseO__Suppl__51300E55". The conflict occurred in database "inventory_db", table "dbo.Suppliers", column 'SupplierID'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddSalesOrdersDetails ~ The INSERT statement conflicted with the FOREIGN KEY constraint "FK__SalesOrde__Custo__59C55456". The conflict occurred in database "inventory_db", table "dbo.Customers", column 'CustomerID'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ The INSERT statement conflicted with the CHECK constraint "CK__StockTran__Trans__69FBBC1F". The conflict occurred in database "inventory_db", table "dbo.StockTransactions", column 'TransactionType'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddSuppliersDetails ~ Invalid object name 'supplier'.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Error converting data type varchar to numeric.;
+01/01/0001 00:00:00 ~ AddSalesOrderItemsDetails ~ Invalid object name 'salesoderitems'.;
+01/01/0001 00:00:00 ~ AddSalesOrderItemsDetails ~ Invalid object name 'salesoderitems'.;
+01/01/0001 00:00:00 ~ AddSalesOrderItemsDetails ~ Error converting data type varchar to numeric.;
+01/01/0001 00:00:00 ~ AddUnitsDetails ~ The INSERT statement conflicted with the CHECK constraint "CK__Units__Status__7C1A6C5A". The conflict occurred in database "inventory_db", table "dbo.Units", column 'Status'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ The INSERT statement conflicted with the CHECK constraint "CK__Categorie__Statu__7755B73D". The conflict occurred in database "inventory_db", table "dbo.Categories", column 'Status'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Invalid object name 'product'.;
+01/01/0001 00:00:00 ~ AddSuppliersDetails ~ Invalid object name 'supplier'.;
+01/01/0001 00:00:00 ~ AddCustomersDetails ~ Invalid object name 'customer'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ The INSERT statement conflicted with the CHECK constraint "CK__StockTran__Trans__24285DB4". The conflict occurred in database "inventory_db", table "dbo.StockTransactions", column 'TransactionType'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ The INSERT statement conflicted with the CHECK constraint "CK__Categorie__Statu__7755B73D". The conflict occurred in database "inventory_db", table "dbo.Categories", column 'Status'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ The INSERT statement conflicted with the CHECK constraint "CK__Categorie__Statu__7755B73D". The conflict occurred in database "inventory_db", table "dbo.Categories", column 'Status'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ The INSERT statement conflicted with the CHECK constraint "CK__Categorie__Statu__7755B73D". The conflict occurred in database "inventory_db", table "dbo.Categories", column 'Status'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ The INSERT statement conflicted with the CHECK constraint "CK__Categorie__Statu__7755B73D". The conflict occurred in database "inventory_db", table "dbo.Categories", column 'Status'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ PutCategoriesDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ AddUnitsDetails ~ The INSERT statement conflicted with the CHECK constraint "CK__Units__Status__7C1A6C5A". The conflict occurred in database "inventory_db", table "dbo.Units", column 'Status'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ PutUnitsDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Invalid object name 'product'.;
+01/01/0001 00:00:00 ~ PutProductsDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ AddSuppliersDetails ~ Invalid object name 'supplier'.;
+01/01/0001 00:00:00 ~ PutSuppliersDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ AddCustomersDetails ~ Invalid object name 'customer'.;
+01/01/0001 00:00:00 ~ PutCustomersDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ AddPurchaseOrdersDetails ~ The INSERT statement conflicted with the FOREIGN KEY constraint "FK__PurchaseO__Suppl__10216507". The conflict occurred in database "inventory_db", table "dbo.Suppliers", column 'SupplierID'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ PutPurchaseOrdersDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Error converting data type varchar to numeric.;
+01/01/0001 00:00:00 ~ AddSalesOrdersDetails ~ The INSERT statement conflicted with the FOREIGN KEY constraint "FK__SalesOrde__Custo__18B6AB08". The conflict occurred in database "inventory_db", table "dbo.Customers", column 'CustomerID'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ PutSalesOrdersDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ AddSalesOrderItemsDetails ~ Error converting data type varchar to numeric.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ The INSERT statement conflicted with the CHECK constraint "CK__StockTran__Trans__24285DB4". The conflict occurred in database "inventory_db", table "dbo.StockTransactions", column 'TransactionType'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ PutStockTransactionsDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Invalid object name 'product'.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Invalid object name 'product'.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Invalid object name 'product'.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Invalid object name 'product'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ The INSERT statement conflicted with the CHECK constraint "CK__StockTran__Trans__24285DB4". The conflict occurred in database "inventory_db", table "dbo.StockTransactions", column 'TransactionType'.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Violation of PRIMARY KEY constraint 'PK__Categori__19093A2B076A88C0'. Cannot insert duplicate key in object 'dbo.Categories'. The duplicate key value is ().
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Violation of PRIMARY KEY constraint 'PK__Categori__19093A2B076A88C0'. Cannot insert duplicate key in object 'dbo.Categories'. The duplicate key value is ().
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Violation of PRIMARY KEY constraint 'PK__Categori__19093A2B076A88C0'. Cannot insert duplicate key in object 'dbo.Categories'. The duplicate key value is ().
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Incorrect syntax near 'CategoryName'.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Incorrect syntax near 'CategoryName'.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Incorrect syntax near 'CategoryName'.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Incorrect syntax near 'CategoryName'.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Cannot insert the value NULL into column 'CategoryID', table 'inventory_db.dbo.Categories'; column does not allow nulls. INSERT fails.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Cannot insert the value NULL into column 'CategoryID', table 'inventory_db.dbo.Categories'; column does not allow nulls. INSERT fails.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Cannot insert the value NULL into column 'CategoryID', table 'inventory_db.dbo.Categories'; column does not allow nulls. INSERT fails.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Cannot insert the value NULL into column 'CategoryID', table 'inventory_db.dbo.Categories'; column does not allow nulls. INSERT fails.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Cannot insert the value NULL into column 'CategoryID', table 'inventory_db.dbo.Categories'; column does not allow nulls. INSERT fails.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Cannot insert the value NULL into column 'CategoryID', table 'inventory_db.dbo.Categories'; column does not allow nulls. INSERT fails.
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Cannot insert explicit value for identity column in table 'PurchaseOrderItems' when IDENTITY_INSERT is set to OFF.;
+01/01/0001 00:00:00 ~ AddPurchaseOrdersDetails ~ Cannot insert explicit value for identity column in table 'PurchaseOrders' when IDENTITY_INSERT is set to OFF.;
+01/01/0001 00:00:00 ~ PutPurchaseOrdersDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ AddSalesOrderItemsDetails ~ Cannot insert explicit value for identity column in table 'SalesOrderItems' when IDENTITY_INSERT is set to OFF.;
+01/01/0001 00:00:00 ~ AddSalesOrdersDetails ~ Cannot insert explicit value for identity column in table 'SalesOrders' when IDENTITY_INSERT is set to OFF.;
+01/01/0001 00:00:00 ~ PutSalesOrdersDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Violation of UNIQUE KEY constraint 'UQ__Categori__8517B2E0EA66A2BD'. Cannot insert duplicate key in object 'dbo.Categories'. The duplicate key value is (ffjgx).
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Violation of UNIQUE KEY constraint 'UQ__Categori__8517B2E0EA66A2BD'. Cannot insert duplicate key in object 'dbo.Categories'. The duplicate key value is (ffjgx).
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ AddCategoriesDetails ~ Violation of UNIQUE KEY constraint 'UQ__Categori__8517B2E0EA66A2BD'. Cannot insert duplicate key in object 'dbo.Categories'. The duplicate key value is (ffjgx).
+The statement has been terminated.;
+01/01/0001 00:00:00 ~ PutUnitsDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ PutUnitsDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ PutUnitsDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ PutUnitsDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ PutUnitsDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ PutUnitsDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ PutUnitsDetails ~ Incorrect syntax near the keyword 'WHERE'.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Conversion failed when converting the varchar value 'opt' to data type int.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Conversion failed when converting the varchar value 'opt' to data type int.;
+01/01/0001 00:00:00 ~ AddSalesOrdersDetails ~ Cannot insert explicit value for identity column in table 'SalesOrders' when IDENTITY_INSERT is set to OFF.;
+01/01/0001 00:00:00 ~ AddSalesOrdersDetails ~ Cannot insert explicit value for identity column in table 'SalesOrders' when IDENTITY_INSERT is set to OFF.;
+01/01/0001 00:00:00 ~ AddSalesOrdersDetails ~ Cannot insert explicit value for identity column in table 'SalesOrders' when IDENTITY_INSERT is set to OFF.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'UserId'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'UserId'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'UserId'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'UserId'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'UserId'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'UserId'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'UserId'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'UserId'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'UserID'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'UserID'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'UserID'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'Status'.;
+01/01/0001 00:00:00 ~ AddStockTransactionsDetails ~ Invalid column name 'Status'.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Conversion failed when converting the varchar value 'opt' to data type int.;
+01/01/0001 00:00:00 ~ GetUnitsByUnitId ~ Unit ID is required;
+01/01/0001 00:00:00 ~ Register ~ Cannot insert the value NULL into column 'Role', table 'inventory_db.dbo.Users'; column does not allow nulls. INSERT fails.;
+01/01/0001 00:00:00 ~ Register ~ Cannot insert the value NULL into column 'Role', table 'inventory_db.dbo.Users'; column does not allow nulls. INSERT fails.;
+01/01/0001 00:00:00 ~ Register ~ Cannot insert the value NULL into column 'Role', table 'inventory_db.dbo.Users'; column does not allow nulls. INSERT fails.;
+01/01/0001 00:00:00 ~ Register ~ Cannot insert the value NULL into column 'Role', table 'inventory_db.dbo.Users'; column does not allow nulls. INSERT fails.;
+01/01/0001 00:00:00 ~ Register ~ Cannot insert the value NULL into column 'Role', table 'inventory_db.dbo.Users'; column does not allow nulls. INSERT fails.;
+01/01/0001 00:00:00 ~ Register ~ Cannot insert the value NULL into column 'Role', table 'inventory_db.dbo.Users'; column does not allow nulls. INSERT fails.;
+01/01/0001 00:00:00 ~ Register ~ Cannot insert the value NULL into column 'Role', table 'inventory_db.dbo.Users'; column does not allow nulls. INSERT fails.;
+01/01/0001 00:00:00 ~ Register ~ Cannot insert the value NULL into column 'Role', table 'inventory_db.dbo.Users'; column does not allow nulls. INSERT fails.;
+01/01/0001 00:00:00 ~ Register ~ Cannot insert the value NULL into column 'Role', table 'inventory_db.dbo.Users'; column does not allow nulls. INSERT fails.;
+01/01/0001 00:00:00 ~ Register ~ Cannot insert the value NULL into column 'Role', table 'inventory_db.dbo.Users'; column does not allow nulls. INSERT fails.;
+01/01/0001 00:00:00 ~ Register ~ Cannot insert the value NULL into column 'Role', table 'inventory_db.dbo.Users'; column does not allow nulls. INSERT fails.;
+01/01/0001 00:00:00 ~ Register ~ UserName already exists;
+01/01/0001 00:00:00 ~ GetCategoriesByCategoryId ~ Category ID is required;
+01/01/0001 00:00:00 ~ GetAllCustomers ~ Procedure or function InventoryCustomers has too many arguments specified.;
+01/01/0001 00:00:00 ~ Register ~ Violation of PRIMARY KEY constraint 'PK__Users__1788CCAC6A8665BC'. Cannot insert duplicate key in object 'dbo.Users'. The duplicate key value is (2).;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Error converting data type nvarchar to int.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Error converting data type nvarchar to int.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Error converting data type nvarchar to decimal.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Error converting data type nvarchar to decimal.;
+01/01/0001 00:00:00 ~ AddProductsDetails ~ Cannot insert the value NULL into column 'ProductName', table 'inventory_db.dbo.Products'; column does not allow nulls. INSERT fails.;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetPurchaseOrderItemsByItemId ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetPurchaseOrderItemsByItemId ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ GetAllPurchaseOrderItems ~ Valid values: 1=GetAll, 2=GetByID, 3=Add, 4=Update;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ ? Not enough stock! Cannot perform OUT transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ ? Not enough stock! Cannot perform OUT transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ The INSERT statement conflicted with the FOREIGN KEY constraint "FK__PurchaseO__Produ__4EC8A2F6". The conflict occurred in database "inventory_db", table "dbo.Products", column 'ProductID'.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ ? Not enough stock! Cannot perform OUT transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 55) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 55) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 71) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 62) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 62) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 55) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 55) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 63) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 52) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 73) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 64) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 70) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;
+01/01/0001 00:00:00 ~ AddPurchaseOrderItemsDetails ~ Transaction (Process ID 71) was deadlocked on lock resources with another process and has been chosen as the deadlock victim. Rerun the transaction.;

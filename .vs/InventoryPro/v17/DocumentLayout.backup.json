@@ -1,0 +1,1173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|c:\\users\\senul\\desktop\\office assignment\\as 06(inventory)\\procedure ( new backend )\\webapplication1\\webapplication1\\dataaccess\\dacategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\dataaccess\\dacategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\interfaces\\icategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\interfaces\\icategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\databaseconnectivity\\dbconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\databaseconnectivity\\dbconnect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\requestapimodels\\customersrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\requestapimodels\\customersrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\static\\loghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\static\\loghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\controllers\\customerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\requestapimodels\\productsrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\requestapimodels\\productsrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\requestapimodels\\categoriesrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\requestapimodels\\categoriesrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\requestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\requestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\proceduredbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\proceduredbmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\dataaccess\\daunits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\dataaccess\\daunits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\controllers\\purchaseorderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\controllers\\purchaseorderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\controllers\\salesorderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\controllers\\salesorderitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\app_start\\unityconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\businesslayer\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\businesslayer\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\dataaccess\\dausers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\dataaccess\\dausers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\controllers\\stocktransactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\controllers\\stocktransactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\dataaccess\\daproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\dataaccess\\daproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\requestapimodels\\usersrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\requestapimodels\\usersrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\interfaces\\iusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\interfaces\\iusers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\customersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\customersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\categories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\requestapimodels\\unitsrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\requestapimodels\\unitsrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\requestapimodels\\suppliersrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\requestapimodels\\suppliersrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\requestapimodels\\stocktransactionsrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\requestapimodels\\stocktransactionsrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\requestapimodels\\salesordersrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\requestapimodels\\salesordersrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\requestapimodels\\salesorderitemsrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\requestapimodels\\salesorderitemsrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\requestapimodels\\purchaseordersrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\requestapimodels\\purchaseordersrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\requestapimodels\\purchaseorderitemsrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\requestapimodels\\purchaseorderitemsrequestapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\businesslayer\\jwttokengenerators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\businesslayer\\jwttokengenerators.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\productsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\productsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\businesslayer\\authentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\businesslayer\\authentication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\interfaces\\isalesorderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\interfaces\\isalesorderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\interfaces\\isalesorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\interfaces\\isalesorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\interfaces\\istocktransactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\interfaces\\istocktransactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\dataaccess\\dastocktransactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\dataaccess\\dastocktransactions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\controllers\\salesorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\controllers\\salesorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\dataaccess\\dapurchaseorderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\dataaccess\\dapurchaseorderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\dataaccess\\dacustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\dataaccess\\dacustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\controllers\\unitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\controllers\\unitscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\controllers\\supplierscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\controllers\\supplierscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\controllers\\purchaseorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\controllers\\purchaseorderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\interfaces\\ipurchaseorderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\interfaces\\ipurchaseorderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\salesorderitemsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\salesorderitemsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\dataaccess\\dasalesorderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\dataaccess\\dasalesorderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\purchaseorderitemsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\purchaseorderitemsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\interfaces\\iproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\interfaces\\iproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\interfaces\\icustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\interfaces\\icustomers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\global.asax||{4D30FDB3-AB3E-4810-B6F2-64627BCCA384}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\global.asax||{4D30FDB3-AB3E-4810-B6F2-64627BCCA384}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\usersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\usersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\unitsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\unitsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\suppliersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\suppliersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\stocktransactionsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\stocktransactionsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\salesordersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\salesordersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\models\\purchaseordersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\models\\purchaseordersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\dataaccess\\dasuppliers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\dataaccess\\dasuppliers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\dataaccess\\dasalesorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\dataaccess\\dasalesorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\dataaccess\\dapurchaseorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\dataaccess\\dapurchaseorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\interfaces\\iunits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\interfaces\\iunits.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\interfaces\\isuppliers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\interfaces\\isuppliers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\webapplication1\\interfaces\\ipurchaseorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E0F93C3-747F-4920-B6C6-1FD3E9D314F3}|WebApplication1\\InventoryPro.csproj|solutionrelative:webapplication1\\interfaces\\ipurchaseorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 242,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T09:19:28.531Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DACategories.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DACategories.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DataAccess\\DACategories.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DACategories.cs",
+              "RelativeToolTip": "WebApplication1\\DataAccess\\DACategories.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwDMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:15:19.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LogHandler.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Static\\LogHandler.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Static\\LogHandler.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Static\\LogHandler.cs",
+              "RelativeToolTip": "WebApplication1\\Static\\LogHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T03:28:27.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomersRequestAPI.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\CustomersRequestAPI.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\RequestApiModels\\CustomersRequestAPI.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\CustomersRequestAPI.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\RequestApiModels\\CustomersRequestAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:25.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DBConnect.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataBaseConnectivity\\DBConnect.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DataBaseConnectivity\\DBConnect.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataBaseConnectivity\\DBConnect.cs",
+              "RelativeToolTip": "WebApplication1\\DataBaseConnectivity\\DBConnect.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T03:35:34.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICategories.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\ICategories.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Interfaces\\ICategories.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\ICategories.cs",
+              "RelativeToolTip": "WebApplication1\\Interfaces\\ICategories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T06:17:03.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:14:34.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductsRequestAPI.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\ProductsRequestAPI.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\RequestApiModels\\ProductsRequestAPI.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\ProductsRequestAPI.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\RequestApiModels\\ProductsRequestAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T04:49:50.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoriesRequestAPI.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\CategoriesRequestAPI.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\RequestApiModels\\CategoriesRequestAPI.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\CategoriesRequestAPI.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\RequestApiModels\\CategoriesRequestAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:23.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Response.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\Response.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Response.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\Response.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T03:33:45.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RequestAPI.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestAPI.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\RequestAPI.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestAPI.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\RequestAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:59.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProcedureDBModel.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\ProcedureDBModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\ProcedureDBModel.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\ProcedureDBModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\ProcedureDBModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T05:38:43.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DAUnits.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DAUnits.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DataAccess\\DAUnits.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DAUnits.cs",
+              "RelativeToolTip": "WebApplication1\\DataAccess\\DAUnits.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:16:55.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PurchaseOrderItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\PurchaseOrderItemsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\PurchaseOrderItemsController.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\PurchaseOrderItemsController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\PurchaseOrderItemsController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:14:53.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SalesOrderItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\SalesOrderItemsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\SalesOrderItemsController.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\SalesOrderItemsController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\SalesOrderItemsController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAUwB4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:14:59.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Global.asax.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Global.asax.cs",
+              "RelativeToolTip": "WebApplication1\\Global.asax.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T11:10:09.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\packages.config",
+              "RelativeDocumentMoniker": "WebApplication1\\packages.config",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\packages.config",
+              "RelativeToolTip": "WebApplication1\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-07T08:41:16.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UnityConfig.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\App_Start\\UnityConfig.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\App_Start\\UnityConfig.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\App_Start\\UnityConfig.cs",
+              "RelativeToolTip": "WebApplication1\\App_Start\\UnityConfig.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T03:15:06.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAADACAAAAAAAAAAAAwKEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T04:43:18.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "WebApplication1\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:02.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\App_Start\\FilterConfig.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "WebApplication1\\App_Start\\FilterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:00.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\App_Start\\BundleConfig.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "WebApplication1\\App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:17:58.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Web.config",
+              "RelativeDocumentMoniker": "WebApplication1\\Web.config",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Web.config",
+              "RelativeToolTip": "WebApplication1\\Web.config",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAGEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-07T08:42:37.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\BusinessLayer\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\BusinessLayer\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\BusinessLayer\\PasswordHasher.cs",
+              "RelativeToolTip": "WebApplication1\\BusinessLayer\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T04:51:12.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAvwB8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T03:47:33.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DAUsers.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DAUsers.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DataAccess\\DAUsers.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DAUsers.cs",
+              "RelativeToolTip": "WebApplication1\\DataAccess\\DAUsers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T06:00:45.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IUsers.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\IUsers.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Interfaces\\IUsers.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\IUsers.cs",
+              "RelativeToolTip": "WebApplication1\\Interfaces\\IUsers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:14:27.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StockTransactionsController.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\StockTransactionsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\StockTransactionsController.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\StockTransactionsController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\StockTransactionsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:15:06.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DAProducts.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DAProducts.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DataAccess\\DAProducts.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DAProducts.cs",
+              "RelativeToolTip": "WebApplication1\\DataAccess\\DAProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAK4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T04:29:24.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UsersRequestAPI.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\UsersRequestAPI.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\RequestApiModels\\UsersRequestAPI.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\UsersRequestAPI.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\RequestApiModels\\UsersRequestAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:41.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CustomersModel.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\CustomersModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\CustomersModel.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\CustomersModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\CustomersModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:50.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Categories.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\Categories.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Categories.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\Categories.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Categories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T03:12:53.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UnitsRequestAPI.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\UnitsRequestAPI.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\RequestApiModels\\UnitsRequestAPI.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\UnitsRequestAPI.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\RequestApiModels\\UnitsRequestAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T03:33:32.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SuppliersRequestAPI.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\SuppliersRequestAPI.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\RequestApiModels\\SuppliersRequestAPI.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\SuppliersRequestAPI.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\RequestApiModels\\SuppliersRequestAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:38.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "StockTransactionsRequestAPI.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\StockTransactionsRequestAPI.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\RequestApiModels\\StockTransactionsRequestAPI.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\StockTransactionsRequestAPI.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\RequestApiModels\\StockTransactionsRequestAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T05:57:10.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SalesOrdersRequestAPI.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\SalesOrdersRequestAPI.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\RequestApiModels\\SalesOrdersRequestAPI.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\SalesOrdersRequestAPI.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\RequestApiModels\\SalesOrdersRequestAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:35.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "SalesOrderItemsRequestAPI.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\SalesOrderItemsRequestAPI.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\RequestApiModels\\SalesOrderItemsRequestAPI.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\SalesOrderItemsRequestAPI.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\RequestApiModels\\SalesOrderItemsRequestAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:33.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PurchaseOrdersRequestAPI.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\PurchaseOrdersRequestAPI.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\RequestApiModels\\PurchaseOrdersRequestAPI.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\PurchaseOrdersRequestAPI.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\RequestApiModels\\PurchaseOrdersRequestAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:32.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PurchaseOrderItemsRequestAPI.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\PurchaseOrderItemsRequestAPI.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\RequestApiModels\\PurchaseOrderItemsRequestAPI.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\RequestApiModels\\PurchaseOrderItemsRequestAPI.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\RequestApiModels\\PurchaseOrderItemsRequestAPI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T05:52:23.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "JwtTokenGenerators.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\BusinessLayer\\JwtTokenGenerators.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\BusinessLayer\\JwtTokenGenerators.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\BusinessLayer\\JwtTokenGenerators.cs",
+              "RelativeToolTip": "WebApplication1\\BusinessLayer\\JwtTokenGenerators.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T03:34:27.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ProductsModel.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\ProductsModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\ProductsModel.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\ProductsModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\ProductsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:54.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Authentication.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\BusinessLayer\\Authentication.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\BusinessLayer\\Authentication.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\BusinessLayer\\Authentication.cs",
+              "RelativeToolTip": "WebApplication1\\BusinessLayer\\Authentication.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T03:28:49.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ISalesOrderItems.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\ISalesOrderItems.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Interfaces\\ISalesOrderItems.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\ISalesOrderItems.cs",
+              "RelativeToolTip": "WebApplication1\\Interfaces\\ISalesOrderItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:22:13.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ISalesOrders.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\ISalesOrders.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Interfaces\\ISalesOrders.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\ISalesOrders.cs",
+              "RelativeToolTip": "WebApplication1\\Interfaces\\ISalesOrders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:14:20.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IStockTransactions.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\IStockTransactions.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Interfaces\\IStockTransactions.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\IStockTransactions.cs",
+              "RelativeToolTip": "WebApplication1\\Interfaces\\IStockTransactions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:24:02.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "DAStockTransactions.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DAStockTransactions.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DataAccess\\DAStockTransactions.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DAStockTransactions.cs",
+              "RelativeToolTip": "WebApplication1\\DataAccess\\DAStockTransactions.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAewBAAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T05:57:44.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "SalesOrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\SalesOrdersController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\SalesOrdersController.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\SalesOrdersController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\SalesOrdersController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:15:04.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "UnitsController.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\UnitsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\UnitsController.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\UnitsController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\UnitsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:15:09.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "DAPurchaseOrderItems.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DAPurchaseOrderItems.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DataAccess\\DAPurchaseOrderItems.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DAPurchaseOrderItems.cs",
+              "RelativeToolTip": "WebApplication1\\DataAccess\\DAPurchaseOrderItems.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowFQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T04:30:10.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DACustomers.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DACustomers.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DataAccess\\DACustomers.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DACustomers.cs",
+              "RelativeToolTip": "WebApplication1\\DataAccess\\DACustomers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:15:25.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "SuppliersController.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\SuppliersController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\SuppliersController.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\SuppliersController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\SuppliersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:15:08.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "PurchaseOrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\PurchaseOrdersController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\PurchaseOrdersController.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\PurchaseOrdersController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\PurchaseOrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:14:56.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IPurchaseOrderItems.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\IPurchaseOrderItems.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Interfaces\\IPurchaseOrderItems.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\IPurchaseOrderItems.cs",
+              "RelativeToolTip": "WebApplication1\\Interfaces\\IPurchaseOrderItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:20:44.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "SalesOrderItemsModel.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\SalesOrderItemsModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\SalesOrderItemsModel.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\SalesOrderItemsModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\SalesOrderItemsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:19:02.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DASalesOrderItems.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DASalesOrderItems.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DataAccess\\DASalesOrderItems.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DASalesOrderItems.cs",
+              "RelativeToolTip": "WebApplication1\\DataAccess\\DASalesOrderItems.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAgwI8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T04:30:29.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "PurchaseOrderItemsModel.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\PurchaseOrderItemsModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\PurchaseOrderItemsModel.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\PurchaseOrderItemsModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\PurchaseOrderItemsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T05:52:26.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "IProducts.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\IProducts.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Interfaces\\IProducts.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\IProducts.cs",
+              "RelativeToolTip": "WebApplication1\\Interfaces\\IProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:20:19.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T03:48:03.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ICustomers.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\ICustomers.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Interfaces\\ICustomers.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\ICustomers.cs",
+              "RelativeToolTip": "WebApplication1\\Interfaces\\ICustomers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:14:06.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Global.asax",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Global.asax",
+              "RelativeDocumentMoniker": "WebApplication1\\Global.asax",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Global.asax",
+              "RelativeToolTip": "WebApplication1\\Global.asax",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000179|",
+              "WhenOpened": "2025-10-13T04:21:59.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "SalesOrdersModel.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\SalesOrdersModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\SalesOrdersModel.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\SalesOrdersModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\SalesOrdersModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:19:05.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "SuppliersModel.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\SuppliersModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\SuppliersModel.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\SuppliersModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\SuppliersModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:19:08.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "UnitsModel.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\UnitsModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\UnitsModel.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\UnitsModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\UnitsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:19:09.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "UsersModel.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\UsersModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\UsersModel.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\UsersModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\UsersModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:19:10.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "PurchaseOrdersModel.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\PurchaseOrdersModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\PurchaseOrdersModel.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\PurchaseOrdersModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\PurchaseOrdersModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:18:57.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "StockTransactionsModel.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\StockTransactionsModel.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\StockTransactionsModel.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Models\\StockTransactionsModel.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\StockTransactionsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T05:54:46.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "DASuppliers.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DASuppliers.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DataAccess\\DASuppliers.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DASuppliers.cs",
+              "RelativeToolTip": "WebApplication1\\DataAccess\\DASuppliers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:16:49.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "DASalesOrders.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DASalesOrders.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DataAccess\\DASalesOrders.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DASalesOrders.cs",
+              "RelativeToolTip": "WebApplication1\\DataAccess\\DASalesOrders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:15:45.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "DAPurchaseOrders.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DAPurchaseOrders.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\DataAccess\\DAPurchaseOrders.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\DataAccess\\DAPurchaseOrders.cs",
+              "RelativeToolTip": "WebApplication1\\DataAccess\\DAPurchaseOrders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T04:30:20.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "IUnits.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\IUnits.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Interfaces\\IUnits.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\IUnits.cs",
+              "RelativeToolTip": "WebApplication1\\Interfaces\\IUnits.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:14:26.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "IPurchaseOrders.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\IPurchaseOrders.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Interfaces\\IPurchaseOrders.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\IPurchaseOrders.cs",
+              "RelativeToolTip": "WebApplication1\\Interfaces\\IPurchaseOrders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-13T04:14:17.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ISuppliers.cs",
+              "DocumentMoniker": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\ISuppliers.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Interfaces\\ISuppliers.cs",
+              "ToolTip": "C:\\Users\\senul\\Desktop\\Office Assignment\\As 06(Inventory)\\PROCEDURE ( New Backend )\\WebApplication1\\WebApplication1\\Interfaces\\ISuppliers.cs",
+              "RelativeToolTip": "WebApplication1\\Interfaces\\ISuppliers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T08:02:10.801Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
